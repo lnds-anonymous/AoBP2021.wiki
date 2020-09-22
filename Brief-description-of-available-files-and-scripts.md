@@ -1,4 +1,4 @@
-**Welcome to the BioCon2020 wiki!**
+**Welcome to the PED2020 wiki!**
 
 Below is a brief description of all files present in the _Code_ tab of this repository:
 
